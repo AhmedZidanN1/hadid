@@ -1,7 +1,7 @@
 {
  "products": [
   {
-   "name": "دمبل قابل للتعديل 15 كجم بتعديل سريع",
+   "name": "دمبل قابل للتعديل 15 كجم بتعديل سريع [pt]",
    "cat": "fitness",
    "sub": "أدوات تمرين للبيت",
    "price_egp": 16075,
@@ -24,7 +24,7 @@
    "cat": "fitness",
    "sub": "أدوات تمرين للبيت",
    "price_egp": 3830,
-   "price_usd": 51.0,
+   "price_usd": 51,
    "was_egp": 0,
    "discount": 0,
    "rating": 0,
