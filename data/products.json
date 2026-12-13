@@ -455,6 +455,25 @@
    "mode": "hybrid",
    "slug": "yoga-wheel-set",
    "alt": "طقم عجلات يوغا — أدوات رياضة من متجر hadid"
+  },
+  {
+   "name": "كرة تدليك",
+   "cat": "fitness",
+   "sub": "أدوات رياضة",
+   "price_egp": 706,
+   "price_usd": 13.01,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/massage-ball-deep-tissue.webp",
+   "sizes": [],
+   "colors": [],
+   "desc": "كرة تدليك للأنسجة العميقة، تفك العقد العضلية بعد التمرين.",
+   "mode": "hybrid",
+   "slug": "massage-ball-deep-tissue",
+   "alt": "كرة تدليك — أدوات رياضة من متجر hadid"
   }
  ],
  "hero": [
