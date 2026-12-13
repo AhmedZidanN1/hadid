@@ -436,6 +436,25 @@
    "mode": "hybrid",
    "slug": "agility-ladder",
    "alt": "سلم رشاقة أرضي — أدوات رياضة من متجر hadid"
+  },
+  {
+   "name": "طقم عجلات يوغا",
+   "cat": "fitness",
+   "sub": "أدوات رياضة",
+   "price_egp": 1578,
+   "price_usd": 29.08,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/yoga-wheel-set.webp",
+   "sizes": [],
+   "colors": [],
+   "desc": "٣ عجلات يوغا بأحجام مختلفة، لتقوية الظهر وفتح الصدر.",
+   "mode": "hybrid",
+   "slug": "yoga-wheel-set",
+   "alt": "طقم عجلات يوغا — أدوات رياضة من متجر hadid"
   }
  ],
  "hero": [
