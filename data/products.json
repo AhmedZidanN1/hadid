@@ -531,6 +531,25 @@
    "mode": "hybrid",
    "slug": "cork-yoga-block",
    "alt": "بلوك يوغا فلين طبيعي — أدوات يوغا من متجر hadid"
+  },
+  {
+   "name": "كرة حديد للتمرين",
+   "cat": "fitness",
+   "sub": "أدوات لياقة",
+   "price_egp": 540,
+   "price_usd": 9.95,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/kettlebell-cast-iron.webp",
+   "sizes": [],
+   "colors": [],
+   "desc": "كرة حديد زهر بمقبض مطاطي، للتمرين المنزلي وتقوية عضلات الجسم",
+   "mode": "hybrid",
+   "slug": "kettlebell-cast-iron",
+   "alt": "كرة حديد للتمرين — أدوات لياقة من متجر hadid"
   }
  ],
  "hero": [
