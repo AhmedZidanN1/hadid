@@ -550,6 +550,27 @@
    "mode": "hybrid",
    "slug": "kettlebell-cast-iron",
    "alt": "كرة حديد للتمرين — أدوات لياقة من متجر hadid"
+  },
+  {
+   "name": "حلقة بيلاتس",
+   "cat": "fitness",
+   "sub": "أدوات لياقة",
+   "price_egp": 256,
+   "price_usd": 4.72,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/pilates-ring.webp",
+   "sizes": [],
+   "colors": [
+    "بنفسجي"
+   ],
+   "desc": "حلقة بيلاتس مطاطية بنسختين للضغط، بتقوّي عضلات الجسم وتنفع لتمارين البيت.",
+   "mode": "hybrid",
+   "slug": "pilates-ring",
+   "alt": "حلقة بيلاتس — أدوات لياقة من متجر hadid"
   }
  ],
  "hero": [
